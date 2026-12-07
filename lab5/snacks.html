@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Закуски – Новый год</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ul class="garland" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+  <div class="layout">
+    <aside class="sidebar">
+      <img src="images/logo.svg" alt="Логотип сайта: золотая звезда на красном фоне">
+      <p class="site-title">Закуски и развлечения на Новый год</p>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="snacks.html" id="current">Закуски</a>
+        <a href="olivier.html">Оливье</a>
+        <a href="activities.html">Чем заняться</a>
+        <a href="form.html">Анкета гостя</a>
+        <a href="about.html">Об авторе</a>
+      </nav>
+    </aside>
+    <main class="content">
+      <h1>Закуски на новогодний стол</h1>
+      <p>В таблице собраны пять вариантов закусок: два традиционных салата и три холодные закуски, которые готовятся быстро. Значения приблизительные и зависят от навыков и количества гостей</p>
+      <table>
+        <caption>Таблица 1. Закуски для новогоднего стола</caption>
+        <thead>
+          <tr>
+            <th class="left">Блюдо</th>
+            <th class="left">Основа</th>
+            <th class="right">Время, мин</th>
+            <th class="center">Порций</th>
+          </tr>
+        </thead>
+        <tbody id="snacks-body"><tr><td colspan="4">Загрузка данных…</td></tr></tbody>
+      </table>
+      <p class="data-status" id="snacks-status" role="status" aria-live="polite">Запрашиваем данные с сервера…</p>
+      <button type="button" class="submit-button" id="refresh-snacks">Обновить сейчас</button>
+      <p class="note">Таблица загружается через GET-запрос и автоматически обновляется каждые 5 минут, пока страница открыта. Если сервер недоступен, показывается ошибка (</p>
+      <p class="note">Для сельди под шубой время не включает охлаждение: салату нужно постоять в холодильнике несколько часов, поэтому его готовят заранее</p>
+
+      <h2>Как спланировать стол</h2>
+      <ul>
+        <li>Так как сайт учебный смело заявляю - как душа ляжет. Если кто-то подрался за закуски, значит они вышли вкусными... </li>
+        <li><small> Лучше приготовить побольше </small></li>
+      </ul>
+      <footer>Лабораторная работа №5, группа 6401. Коннина Ю. Д.</footer>
+    </main>
+  </div>
+  <script src="js/snacks.js" defer></script>
+</body>
+</html>
